@@ -1,6 +1,7 @@
 ! name: SSRFTestGoggle
-! description: redirect-follow test marker abc123
+! description: LIVEFETCH-1784651599
 ! author: davtest
+! avatar: #597385
 ! homepage: https://example.com
 
 $boost=3,site=example.com

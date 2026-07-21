@@ -1,0 +1,6 @@
+! name: SSRFTestGoggle
+! description: redirect-follow test marker abc123
+! author: davtest
+! homepage: https://example.com
+
+$boost=3,site=example.com

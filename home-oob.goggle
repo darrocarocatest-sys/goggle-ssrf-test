@@ -1,0 +1,7 @@
+! name: HomeOOB
+! description: valid goggle, homepage points at OOB to test homepage fetch
+! author: davtest
+! avatar: #112233
+! homepage: http://62.171.145.137:8085/ggl-homepage-only
+
+$boost=3,site=example.com

@@ -1,0 +1,7 @@
+! name: MetaOOB
+! description: test whether server fetches metadata urls
+! author: davtest
+! homepage: http://62.171.145.137:8085/ggl-homepage-fetch
+! avatar: http://62.171.145.137:8085/ggl-avatar-fetch
+
+$boost=3,site=example.com
